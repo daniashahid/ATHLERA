@@ -159,13 +159,26 @@
 
             <div class="search-box">
 
-                <input type="text" id="product-search-input" placeholder="Search jerseys, boots, cricket gear, F1...">
+                <input
+        type="text"
+        id="product-search-input"
+        placeholder="Search jerseys, boots, cricket gear, F1..."
+        aria-label="Search products"
+    >
 
-                <button type="button" onclick="searchProducts()">
-                    SEARCH
-                </button>
+    <button type="button" onclick="searchProducts()">
+        SEARCH
+    </button>
 
-            </div>
+    <button
+        type="button"
+        onclick="clearProductSearch()"
+        class="clear-search-button"
+    >
+        CLEAR
+    </button>
+
+</div>
 
             <p id="search-message">
                 Explore all 20 products across our collections.

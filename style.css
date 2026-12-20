@@ -2525,3 +2525,60 @@ button.processing {
     transition: background 0.3s ease, color 0.3s ease;
     cursor: pointer;
 }
+.site-footer {
+    background: #24131b;
+    color: white;
+    padding: 45px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-brand h2 {
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    color: #d2bfc6;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links h3 {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.footer-links a {
+    color: #d2bfc6;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #604451;
+    margin-top: 30px;
+    padding-top: 18px;
+    text-align: center;
+    color: #d2bfc6;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;
+    }
+}

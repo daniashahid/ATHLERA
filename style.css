@@ -2577,3 +2577,14 @@ button.processing {
     }
 
 }
+.category-card:hover img {
+    transform: scale(1.05);
+}
+
+.category-card p {
+    transition: letter-spacing 0.3s ease;
+}
+
+.category-card:hover p {
+    letter-spacing: 1px;
+}

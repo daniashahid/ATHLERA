@@ -919,3 +919,12 @@ function closeCart() {
         window.location.href = "index.html";
     }
 }
+function clearProductSearch() {
+    const searchField = document.getElementById("product-search-input");
+
+    if (searchField) {
+        searchField.value = "";
+        filterProducts(false);
+        searchField.focus();
+    }
+}
